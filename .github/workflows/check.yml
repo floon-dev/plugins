@@ -1,0 +1,31 @@
+name: Check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install floon
+        run: |
+          curl -fsSL https://floon.dev/install | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Check what changed
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          wrong=0
+          while IFS= read -r -d '' file; do
+            case "$file" in
+              plugins/*.json) floon plugin check "./$file" || wrong=1 ;;
+            esac
+          done < <(git diff --name-only -z --diff-filter=d "$BASE...HEAD")
+          exit "$wrong"
