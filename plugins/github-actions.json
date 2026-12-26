@@ -1,0 +1,36 @@
+{
+  "id": "github-actions",
+  "repository": "https://github.com/floon-dev/floon-plugin-github-actions",
+  "commit": "d08a2c5a600eb5c1cb26b2561b595da0d70d3b68",
+  "about": {
+    "name": "GitHub Actions",
+    "description": "Shows how your commits do on GitHub Actions, and why one failed",
+    "version": "0.1.0",
+    "author": "floon",
+    "license": "MIT",
+    "repository": "https://github.com/floon-dev/floon-plugin-github-actions",
+    "categories": [
+      "git",
+      "services"
+    ],
+    "icon": "icon.svg",
+    "images": [
+      "images/window.png",
+      "images/panel.png"
+    ]
+  },
+  "access": {
+    "rights": [
+      "workspace.read",
+      "git.read"
+    ],
+    "net": [],
+    "read": [],
+    "read_projects": false,
+    "write": [],
+    "accounts": [
+      "github.com"
+    ],
+    "unlimited": false
+  }
+}
