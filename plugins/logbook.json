@@ -1,0 +1,38 @@
+{
+  "id": "logbook",
+  "repository": "https://github.com/floon-dev/floon-plugin-logbook",
+  "commit": "22b498b9dc163d4b814b7118dd699827e6946ad2",
+  "about": {
+    "name": "Logbook",
+    "description": "How long each task took, for the agents and for you, and what it cost",
+    "version": "0.1.0",
+    "author": "floon",
+    "license": "MIT",
+    "repository": "https://github.com/floon-dev/floon-plugin-logbook",
+    "categories": [
+      "agents",
+      "productivity"
+    ],
+    "icon": "icon.svg",
+    "images": [
+      "images/window.png",
+      "images/task.png",
+      "images/search.png"
+    ]
+  },
+  "access": {
+    "rights": [
+      "workspace.read",
+      "agents.read",
+      "git.read"
+    ],
+    "net": [
+      "models.dev"
+    ],
+    "read": [],
+    "read_projects": false,
+    "write": [],
+    "accounts": [],
+    "unlimited": false
+  }
+}
