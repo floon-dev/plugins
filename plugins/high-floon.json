@@ -1,11 +1,11 @@
 {
   "id": "high-floon",
   "repository": "https://github.com/floon-dev/floon-plugin-high-floon",
-  "commit": "bec41ed29c724f0778848171b4c831e41cfff433",
+  "commit": "27d1a522ee1bde9177b37a86cfb167bc519beff1",
   "about": {
     "name": "High Floon",
     "description": "Outrun a storm in a balloon while your agents work. It pauses when one needs you",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "floon",
     "license": "MIT",
     "repository": "https://github.com/floon-dev/floon-plugin-high-floon",
