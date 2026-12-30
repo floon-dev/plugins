@@ -1,11 +1,11 @@
 {
   "id": "logbook",
   "repository": "https://github.com/floon-dev/floon-plugin-logbook",
-  "commit": "75b94dec2bd227332e7076ad8b893e5d50c04953",
+  "commit": "e3717f443cef6d557076472c7181a84fa52ffa3f",
   "about": {
     "name": "Logbook",
     "description": "How long each task took, for the agents and for you, and what it cost",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "floon",
     "license": "MIT",
     "repository": "https://github.com/floon-dev/floon-plugin-logbook",
