@@ -1,11 +1,11 @@
 {
   "id": "github-actions",
   "repository": "https://github.com/floon-dev/floon-plugin-github-actions",
-  "commit": "57235112a4aa278cce0d512c38e8647bb11cca23",
+  "commit": "fdb14081af6805c58329290e3baa7a38b3c0a60e",
   "about": {
     "name": "GitHub Actions",
     "description": "Shows how your commits do on GitHub Actions, and why one failed",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "author": "floon",
     "license": "MIT",
     "repository": "https://github.com/floon-dev/floon-plugin-github-actions",
