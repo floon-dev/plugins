@@ -1,0 +1,36 @@
+{
+  "id": "prompt-history",
+  "repository": "https://github.com/floon-dev/floon-plugin-prompt-history",
+  "commit": "f23852b452123e39755ec5139bcbf3f9f4162488",
+  "about": {
+    "name": "Prompt History",
+    "description": "Your prompts in a list: jump to one in the terminal, and see what it took",
+    "version": "0.1.0",
+    "author": "floon",
+    "license": "MIT",
+    "repository": "https://github.com/floon-dev/floon-plugin-prompt-history",
+    "categories": [
+      "agents",
+      "productivity"
+    ],
+    "icon": "icon.svg",
+    "images": [
+      "images/window.png",
+      "images/step.png",
+      "images/search.png"
+    ]
+  },
+  "access": {
+    "rights": [
+      "workspace.read",
+      "agents.read",
+      "git.read"
+    ],
+    "net": [],
+    "read": [],
+    "read_projects": false,
+    "write": [],
+    "accounts": [],
+    "unlimited": false
+  }
+}
