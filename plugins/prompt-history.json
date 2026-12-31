@@ -1,11 +1,11 @@
 {
   "id": "prompt-history",
   "repository": "https://github.com/floon-dev/floon-plugin-prompt-history",
-  "commit": "dfaaf760ada3f9eafb4e907e8be71eefbeeb6053",
+  "commit": "7029056e652e7e7c5d50818713546aec5f4de22f",
   "about": {
     "name": "Prompt History",
     "description": "Your prompts in a list: jump to one in the terminal, and see what it took",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "floon",
     "license": "MIT",
     "repository": "https://github.com/floon-dev/floon-plugin-prompt-history",
@@ -16,6 +16,7 @@
     "icon": "icon.svg",
     "images": [
       "images/window.png",
+      "images/panel.png",
       "images/step.png",
       "images/search.png"
     ]
