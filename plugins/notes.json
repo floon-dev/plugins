@@ -1,0 +1,38 @@
+{
+  "id": "notes",
+  "repository": "https://github.com/floon-dev/floon-plugin-notes",
+  "commit": "941956a693067c092598564319d3072189ea9e77",
+  "about": {
+    "name": "Notes",
+    "description": "Notes your agents can work with: send them tasks, they tick them off and write back",
+    "version": "0.1.0",
+    "author": "floon",
+    "license": "MIT",
+    "repository": "https://github.com/floon-dev/floon-plugin-notes",
+    "categories": [
+      "agents",
+      "productivity"
+    ],
+    "icon": "icon.svg",
+    "images": [
+      "images/window.png",
+      "images/send.png",
+      "images/panel.png",
+      "images/list.png"
+    ]
+  },
+  "access": {
+    "rights": [
+      "workspace.read",
+      "agents.read",
+      "agents",
+      "workspace"
+    ],
+    "net": [],
+    "read": [],
+    "read_projects": false,
+    "write": [],
+    "accounts": [],
+    "unlimited": false
+  }
+}
